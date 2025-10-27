@@ -1,0 +1,4 @@
+[32mINFO    [0m apicore.OrderRequest:OrderRequest.py:19 请求接口：/api/front/login，方法：POST，头信息：{}
+[32mINFO    [0m apicore.OrderRequest:OrderRequest.py:22 接口请求成功，返回数据：{'code': 200, 'message': '操作成功', 'data': {'token': '141f2d5085b54b34ad842befc581e11f', 'type': None, 'key': None, 'uid': 1, 'nikeName': '大粽子', 'phone': '18292417675'}}
+[32mINFO    [0m apicore.OrderRequest:OrderRequest.py:19 请求接口：/api/front/address/edit，方法：POST，头信息：{'Content-Type': 'application/json', 'authori-zation': '141f2d5085b54b34ad842befc581e11f'}
+[32mINFO    [0m apicore.OrderRequest:OrderRequest.py:22 接口请求成功，返回数据：{'code': 200, 'message': '操作成功', 'data': {'id': 4, 'uid': 1, 'realName': 'aa', 'phone': '17777777777', 'province': '北京市', 'city': '北京市', 'cityId': 2, 'district': '东城区', 'detail': 'asassaasas', 'postCode': None, 'longitude': None, 'latitude': None, 'isDefault': True, 'isDel': None, 'updateTime': None, 'createTime': None}}

@@ -1,0 +1,6 @@
+2025-01-17 19:31:57,799 - INFO - 请求接口：/api/front/address/edit，方法：POST，头信息：{'Content-Type': 'application/json', 'authori-zation': '141f2d5085b54b34ad842befc581e11f'}
+2025-01-17 19:31:57,799 - INFO - 请求接口：/api/front/address/edit，方法：POST，头信息：{'Content-Type': 'application/json', 'authori-zation': '141f2d5085b54b34ad842befc581e11f'}
+2025-01-17 19:31:57,799 - INFO - 请求接口：/api/front/address/edit，方法：POST，头信息：{'Content-Type': 'application/json', 'authori-zation': '141f2d5085b54b34ad842befc581e11f'}
+2025-01-17 19:31:57,838 - INFO - 接口请求成功，返回数据：{'code': 400, 'message': '收货人姓名不能为空', 'data': None}
+2025-01-17 19:31:57,838 - INFO - 接口请求成功，返回数据：{'code': 400, 'message': '收货人姓名不能为空', 'data': None}
+2025-01-17 19:31:57,838 - INFO - 接口请求成功，返回数据：{'code': 400, 'message': '收货人姓名不能为空', 'data': None}
